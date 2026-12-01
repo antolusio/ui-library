@@ -21,7 +21,7 @@ local Hub = {
 }
 Environment.JunkMechanicsHub = Hub
 
-local LibraryUrl = "https://raw.githubusercontent.com/PookiePepelsss/Airflow-UI/refs/heads/main/Source.luau"
+local LibraryUrl = "https://raw.githubusercontent.com/antolusio/ui-library/refs/heads/main/source.luau"
 local CreditsUrl = "https://raw.githubusercontent.com/Bac0nHck/Something/refs/heads/main/telegram"
 
 local Storage = {
